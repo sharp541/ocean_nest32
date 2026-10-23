@@ -18,7 +18,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
         KC_D,       KC_P,       KC_E,       KC_M,                                                       KC_R,       KC_O,       KC_G,       KC_T,
         KC_DOT,     KC_I,       KC_U,       KC_N,       KC_Y,                               KC_K,       KC_S,       KC_A,       KC_H,       KC_Z,
         KC_W,                                                                                                       MS_BTN1,    MOU_L,      KC_B,
-                                                        NUM_L,    FUN_L,CTL_T(KC_DEL),    SYM_L
+                                                        NUM_L,      FUN_L,      CTL_T(KC_DEL),    SYM_L
     ),
 
     [_MOUSE_LAYER] = LAYOUT(
