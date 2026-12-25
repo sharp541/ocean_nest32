@@ -36,6 +36,16 @@
         "enabled": true,
         "handedness": {
             "pin": "GP26"
+        },
+        "encoder": {
+            "right": {
+                "rotary": [
+                    {
+                        "pin_a": "NO_PIN",
+                        "pin_b": "NO_PIN"
+                    }
+                ]
+            }
         }
     },
     "encoder": {
