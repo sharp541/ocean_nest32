@@ -1,32 +1,32 @@
 layout: {qmk_keyboard: ocean_nest32, layout_name: LAYOUT}
 layers:
   ALPHA1:
-  - R
-  - K
-  - I
-  - Y
-  - P
-  - O
-  - U
-  - W
-  - H
-  - S
   - D
-  - T
-  - G
-  - Z
-  - N
+  - P
   - E
-  - A
-  - B
   - M
+  - R
+  - O
+  - G
+  - T
   - .
+  - I
+  - U
+  - N
+  - Y
+  - K
+  - S
+  - A
+  - H
+  - Z
+  - W
   - MS BTN1
-  - LB MO
-  - SPC NUM
-  - {t: TAB, h: CTL}
-  - DEL FUN
-  - BSP SYM
+  - MOU L
+  - B
+  - NUM L
+  - FUN L
+  - {t: DEL, h: CTL}
+  - SYM L
   MOUSE:
   - Ctl+A
   - Ctl+S
@@ -47,9 +47,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Sft+Gui+S
-  - Ctl+T
   - Ctl+W
   - {t: ▽, type: trans}
+  - Ctl+T
   - Ctl+[
   - Ctl+]
   - WFWD

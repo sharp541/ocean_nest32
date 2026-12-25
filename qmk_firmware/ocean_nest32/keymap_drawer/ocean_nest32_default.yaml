@@ -1,32 +1,32 @@
 layout: {qmk_keyboard: ocean_nest32, layout_name: LAYOUT}
 layers:
   ALPHA1:
-  - {t: R (enn)}
-  - {t: K (unn)}
-  - I
-  - Y
-  - {t: P (ao)}
-  - O
-  - U
-  - {t: W (ei)}
-  - H
-  - {t: S (inn)}
-  - {t: D (oi)}
-  - {t: T (ann)}
-  - {t: G (onn)}
-  - {t: Z (uu)}
-  - {t: N (ai)}
+  - {t: D (ai)}
+  - {t: P (ei)}
   - E
-  - A
-  - {t: B (ou)}
-  - {t: M (ui)}
+  - {t: M (enn)}
+  - {t: R (onn)}
+  - O
+  - {t: G (uu)}
+  - {t: T (ou)}
   - .
+  - I
+  - U
+  - {t: N (ann)}
+  - Y
+  - K
+  - {t: S (unn)}
+  - A
+  - H
+  - {t: Z (ui)}
+  - {t: W (inn)}
   - MS BTN1
-  - LB MO
-  - SPC NUM
-  - {t: TAB, h: CTL}
-  - DEL FUN
-  - BSP SYM
+  - {t: MS BTN2, h: MOU}
+  - B
+  - {t: SPC, h: NUM}
+  - {t: TAB, h: FUN}
+  - {t: DEL, h: CTL}
+  - {t: BSPC, h: SYM}
   MOUSE:
   - Ctl+A
   - Ctl+S
@@ -47,9 +47,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Sft+Gui+S
-  - Ctl+T
   - Ctl+W
   - {t: ▽, type: trans}
+  - Ctl+T
   - Ctl+[
   - Ctl+]
   - WFWD
@@ -136,35 +136,35 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
-- p: [9, 1]
-  k: J
-  l: [ALPHA1]
-  a: mid
-- p: [10, 2]
-  k: L
-  l: [ALPHA1]
-  a: mid
-- p: [18, 11]
+- p: [8, 18]
   k: F
   l: [ALPHA1]
   a: mid
-- p: [11, 12]
+- p: [1, 9]
+  k: J
+  l: [ALPHA1]
+  a: mid
+- p: [2, 10]
+  k: L
+  l: [ALPHA1]
+  a: mid
+- p: [3, 11]
   k: V
   l: [ALPHA1]
   a: mid
-- p: [13, 14]
-  k: C
-  l: [ALPHA1]
-  a: mid
-- p: [19, 14]
+- p: [4, 14]
   k: ','
   l: [ALPHA1]
   a: mid
 - p: [5, 15]
-  k: X
+  k: C
   l: [ALPHA1]
   a: mid
 - p: [6, 16]
   k: Q
+  l: [ALPHA1]
+  a: mid
+- p: [17, 21]
+  k: X
   l: [ALPHA1]
   a: mid
