@@ -81,7 +81,7 @@
 	(footprint "kbd_Hole:m2_Screw_Hole"
 		(layer "F.Cu")
 		(uuid "9bef7500-7008-4c27-affa-ca742ff33bda")
-		(at 176.75 137.5)
+		(at 200.5 125)
 		(descr "Mounting Hole 2.2mm, no annular, M2")
 		(tags "mounting hole 2.2mm no annular m2")
 		(property "Reference" "sc2"
@@ -167,7 +167,7 @@
 	(footprint "kbd_Hole:m2_Screw_Hole"
 		(layer "F.Cu")
 		(uuid "a09f2d45-8642-4480-95c3-4d3780b0aca5")
-		(at 171 107)
+		(at 180 112.5)
 		(descr "Mounting Hole 2.2mm, no annular, M2")
 		(tags "mounting hole 2.2mm no annular m2")
 		(property "Reference" "sc0"
@@ -250,96 +250,10 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "kbd_Hole:m2_Screw_Hole"
-		(layer "F.Cu")
-		(uuid "bdebd15c-1b59-436b-b539-237860038d80")
-		(at 183 107)
-		(descr "Mounting Hole 2.2mm, no annular, M2")
-		(tags "mounting hole 2.2mm no annular m2")
-		(property "Reference" "sc1"
-			(at 0 -3.2 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "40ee2faa-225c-45dd-a17e-dc57b65412ed")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "Val**"
-			(at 0 3.2 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e87b6797-fed6-460f-a6bc-173abe6fa3a3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "efcf394e-9c36-4e5c-bcc7-8050143f4789")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2d70966a-5ddd-48c0-bb37-72006ea58c85")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(attr board_only exclude_from_pos_files exclude_from_bom)
-		(fp_circle
-			(center 0 0)
-			(end 2.2 0)
-			(stroke
-				(width 0.15)
-				(type solid)
-			)
-			(fill no)
-			(layer "Cmts.User")
-			(uuid "87d08d07-4eda-4e09-a9f3-560cce8e0e90")
-		)
-		(fp_circle
-			(center 0 0)
-			(end 2.45 0)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "93d18310-75a6-41f8-b7ee-7b738d46ddd5")
-		)
-		(pad "" np_thru_hole circle
-			(at 0 0)
-			(size 2.2 2.2)
-			(drill 2.2)
-			(layers "*.Cu" "*.Mask")
-			(uuid "a9262eda-0aa1-4a72-85d6-9fb314121c89")
-		)
-		(embedded_fonts no)
-	)
 	(gr_arc
-		(start 188.4 138.2)
-		(mid 187.814214 139.614219)
-		(end 186.4 140.2)
+		(start 206 124.5)
+		(mid 205.12132 126.62132)
+		(end 203 127.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -348,9 +262,9 @@
 		(uuid "12e5fb68-61bf-4f16-8fce-f102191c5af4")
 	)
 	(gr_arc
-		(start 169.3 140.2)
-		(mid 167.885786 139.614214)
-		(end 167.3 138.2)
+		(start 180.5 127.5)
+		(mid 178.37868 126.62132)
+		(end 177.5 124.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -359,8 +273,8 @@
 		(uuid "1bffcdc5-5a79-494d-b28c-c4ce176b9566")
 	)
 	(gr_line
-		(start 167.3 105.7)
-		(end 167.3 138.2)
+		(start 177.5 104)
+		(end 177.5 124.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -369,9 +283,9 @@
 		(uuid "3cb7c940-02a9-424a-97e0-d20295bc5a7f")
 	)
 	(gr_arc
-		(start 186.4 103.7)
-		(mid 187.814214 104.285786)
-		(end 188.4 105.7)
+		(start 203 101)
+		(mid 205.12132 101.87868)
+		(end 206 104)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -380,9 +294,9 @@
 		(uuid "65ae524d-fc17-4251-a032-ff6b99fef5d3")
 	)
 	(gr_arc
-		(start 167.3 105.7)
-		(mid 167.885786 104.285786)
-		(end 169.3 103.7)
+		(start 177.5 104)
+		(mid 178.37868 101.87868)
+		(end 180.5 101)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -391,8 +305,8 @@
 		(uuid "8f993fdd-1745-4e3d-978e-3d9eeb28313a")
 	)
 	(gr_line
-		(start 186.4 103.7)
-		(end 169.3 103.7)
+		(start 203 101)
+		(end 180.5 101)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -401,8 +315,8 @@
 		(uuid "c6385483-079f-4fe4-8af4-8f35e9a0e54d")
 	)
 	(gr_line
-		(start 188.4 138.2)
-		(end 188.4 105.7)
+		(start 206 124.5)
+		(end 206 104)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -411,8 +325,8 @@
 		(uuid "d78ac970-689a-4484-8a98-a0c604f56b1e")
 	)
 	(gr_line
-		(start 169.3 140.2)
-		(end 186.4 140.2)
+		(start 180.5 127.5)
+		(end 203 127.5)
 		(stroke
 			(width 0.05)
 			(type default)

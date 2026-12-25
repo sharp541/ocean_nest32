@@ -540,7 +540,7 @@
       "plot": "",
       "pos_files": "",
       "specctra_dsn": "ErgoNest_R.dsn",
-      "step": "OceanNest_R.stl",
+      "step": "OceanNest_R_bottom.stl",
       "svg": "",
       "vrml": ""
     },

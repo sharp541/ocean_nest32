@@ -90,7 +90,7 @@
 	(footprint "kbd_Hole:m2_Screw_Hole"
 		(layer "F.Cu")
 		(uuid "0786d94b-20d4-4008-8a6f-1e5792b99ad0")
-		(at 160.5 119.74)
+		(at 155.2 123.5)
 		(descr "Mounting Hole 2.2mm, no annular, M2")
 		(tags "mounting hole 2.2mm no annular m2")
 		(property "Reference" "ball_hole"
@@ -282,7 +282,7 @@
 	(footprint "kbd_Hole:m2_Screw_Hole"
 		(layer "F.Cu")
 		(uuid "5b3294c4-6200-41ec-b957-93d205508c99")
-		(at 160.5 104.5)
+		(at 155.2 107.76)
 		(descr "Mounting Hole 2.2mm, no annular, M2")
 		(tags "mounting hole 2.2mm no annular m2")
 		(property "Reference" "ball_hole"
@@ -800,7 +800,7 @@
 		(uuid "622e58e4-4cb7-4d03-80f1-125c986091fd")
 	)
 	(gr_line
-		(start 139 97.5)
+		(start 136 97.5)
 		(end 131 97.5)
 		(stroke
 			(width 0.05)
@@ -810,9 +810,9 @@
 		(uuid "04d92f69-31bb-43c2-9b33-38996abb1aa7")
 	)
 	(gr_arc
-		(start 139 97.5)
-		(mid 139.707107 97.792893)
-		(end 140 98.5)
+		(start 136 97.5)
+		(mid 136.707107 97.792893)
+		(end 137 98.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -821,18 +821,8 @@
 		(uuid "f6d4b990-d855-431a-9521-0655e3352692")
 	)
 	(gr_line
-		(start 140 99.5)
-		(end 140 98.5)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "9bf82668-ee01-4c50-8986-c1156688bdd1")
-	)
-	(gr_line
-		(start 140 99.5)
-		(end 140 126.5)
+		(start 137 98.5)
+		(end 137 126.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -841,9 +831,9 @@
 		(uuid "aec370a5-5ddc-4798-8c39-e59f9e6df223")
 	)
 	(gr_arc
-		(start 141 127.5)
-		(mid 140.292893 127.207107)
-		(end 140 126.5)
+		(start 138 127.5)
+		(mid 137.292893 127.207107)
+		(end 137 126.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -864,7 +854,7 @@
 	)
 	(gr_line
 		(start 203 127.5)
-		(end 141 127.5)
+		(end 138 127.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -892,6 +882,12 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "11bbab6e-acf7-4b91-bd7d-d7ade9bcc638")
+	)
+	(group ""
+		(uuid "9c3fe1e0-5c72-45cf-a66f-9ef26494c7d7")
+		(members "184811c3-a44a-4f4e-ac1b-84a96993a791" "aec370a5-5ddc-4798-8c39-e59f9e6df223"
+			"f6d4b990-d855-431a-9521-0655e3352692"
+		)
 	)
 	(embedded_fonts no)
 )

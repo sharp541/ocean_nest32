@@ -90,7 +90,7 @@
 	(footprint "kbd_Hole:m2_Screw_Hole"
 		(layer "B.Cu")
 		(uuid "0eba60ad-c8ad-4f94-bc4f-a080aa819b86")
-		(at 100 117 180)
+		(at 100.5 118 180)
 		(descr "Mounting Hole 2.2mm, no annular, M2")
 		(tags "mounting hole 2.2mm no annular m2")
 		(property "Reference" "hole2"
@@ -2687,7 +2687,7 @@
 	(footprint "kbd_Hole:m2_Screw_Hole"
 		(layer "B.Cu")
 		(uuid "a7bab770-d733-4daa-947e-721ad227612a")
-		(at 100 70 180)
+		(at 99.5 70 180)
 		(descr "Mounting Hole 2.2mm, no annular, M2")
 		(tags "mounting hole 2.2mm no annular m2")
 		(property "Reference" "hole2"
@@ -3412,7 +3412,7 @@
 	(footprint "kbd_Hole:m2_Screw_Hole"
 		(layer "B.Cu")
 		(uuid "c6fcc2b2-1b9f-4f40-8f3a-b13eafe0f9e9")
-		(at 177 70 180)
+		(at 173 117.5 180)
 		(descr "Mounting Hole 2.2mm, no annular, M2")
 		(tags "mounting hole 2.2mm no annular m2")
 		(property "Reference" "hole2"
@@ -3825,7 +3825,7 @@
 	(footprint "kbd_Hole:m2_Screw_Hole"
 		(layer "B.Cu")
 		(uuid "daaf26e0-a6f2-46a4-af9b-7d0bdc161e2e")
-		(at 185 117 180)
+		(at 163 68 180)
 		(descr "Mounting Hole 2.2mm, no annular, M2")
 		(tags "mounting hole 2.2mm no annular m2")
 		(property "Reference" "hole1"
@@ -4237,7 +4237,7 @@
 	)
 	(gr_line
 		(start 94 67)
-		(end 94 119.5)
+		(end 94 121.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -4257,9 +4257,9 @@
 		(uuid "30000000-0000-4000-8000-000000000004")
 	)
 	(gr_arc
-		(start 97 122.5)
-		(mid 94.878696 121.621311)
-		(end 94 119.5)
+		(start 97 124.5)
+		(mid 94.878696 123.621311)
+		(end 94 121.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -4268,8 +4268,8 @@
 		(uuid "30000000-0000-4000-8000-000000000006")
 	)
 	(gr_line
-		(start 97 122.5)
-		(end 121.5 122.5)
+		(start 97 124.5)
+		(end 121 124.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -4278,20 +4278,9 @@
 		(uuid "30000000-0000-4000-8000-000000000007")
 	)
 	(gr_arc
-		(start 122.5 120.5)
-		(mid 122.792892 119.792884)
-		(end 123.5 119.5)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "30000000-0000-4000-8000-000000000010")
-	)
-	(gr_arc
-		(start 122.5 121.5)
-		(mid 122.207105 122.207098)
-		(end 121.5 122.5)
+		(start 121 124.5)
+		(mid 124.535534 123.035534)
+		(end 126 119.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -4299,19 +4288,31 @@
 		(layer "Edge.Cuts")
 		(uuid "30000000-0000-4000-8000-000000000008")
 	)
-	(gr_line
-		(start 122.5 121.5)
-		(end 122.5 120.5)
+	(gr_arc
+		(start 126 119.5)
+		(mid 141 104.5)
+		(end 156 119.5)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "30000000-0000-4000-8000-000000000009")
+		(uuid "45689bb2-c568-4c74-b955-50cb93d61a34")
+	)
+	(gr_arc
+		(start 156 119.5)
+		(mid 157.464466 123.035534)
+		(end 161 124.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "30000000-0000-4000-8000-000000000010")
 	)
 	(gr_line
-		(start 123.5 119.5)
-		(end 169 119.5)
+		(start 161 124.5)
+		(end 169 124.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -4319,21 +4320,10 @@
 		(layer "Edge.Cuts")
 		(uuid "30000000-0000-4000-8000-000000000011")
 	)
-	(gr_circle
-		(center 141 119.5)
-		(end 141 104.5)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(fill no)
-		(layer "Edge.Cuts")
-		(uuid "45689bb2-c568-4c74-b955-50cb93d61a34")
-	)
 	(gr_arc
-		(start 169 119.5)
-		(mid 170.41423 120.085777)
-		(end 171 121.5)
+		(start 169 124.5)
+		(mid 170.41423 125.085777)
+		(end 171 126.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -4342,7 +4332,7 @@
 		(uuid "50000000-0000-4000-8000-000000000007")
 	)
 	(gr_line
-		(start 171 121.5)
+		(start 171 126.5)
 		(end 171 142.239601)
 		(stroke
 			(width 0.05)
@@ -4373,27 +4363,7 @@
 		(uuid "40000000-0000-4000-8000-000000000008")
 	)
 	(gr_line
-		(start 183.0297 72.5676)
-		(end 183.0297 78.8176)
-		(stroke
-			(width 0.05)
-			(type solid)
-		)
-		(layer "Edge.Cuts")
-		(uuid "50000000-0000-4000-8000-000000000002")
-	)
-	(gr_line
-		(start 183.0297 78.8176)
-		(end 195.0297 78.8176)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "50000000-0000-4000-8000-000000000003")
-	)
-	(gr_line
-		(start 192.0297 64)
+		(start 170.5 64)
 		(end 97 64)
 		(stroke
 			(width 0.05)
@@ -4403,9 +4373,9 @@
 		(uuid "50000000-0000-4000-8000-000000000006")
 	)
 	(gr_arc
-		(start 192.0297 64)
-		(mid 194.151037 64.87867)
-		(end 195.0297 67)
+		(start 170.5 64)
+		(mid 171.914214 64.585786)
+		(end 172.5 66)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -4414,8 +4384,50 @@
 		(uuid "50000000-0000-4000-8000-000000000005")
 	)
 	(gr_line
-		(start 195.0297 67)
-		(end 195.0297 72.5676)
+		(start 172.5 66)
+		(end 172.5 84.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "50000000-0000-4000-8000-000000000011")
+	)
+	(gr_arc
+		(start 172.5 84.2)
+		(mid 172.792893 84.907107)
+		(end 173.5 85.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "50000000-0000-4000-8000-000000000012")
+	)
+	(gr_line
+		(start 173.5 85.2)
+		(end 193.0297 85.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "50000000-0000-4000-8000-000000000013")
+	)
+	(gr_arc
+		(start 193.0297 85.2)
+		(mid 194.443914 85.785786)
+		(end 195.0297 87.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "50000000-0000-4000-8000-000000000014")
+	)
+	(gr_line
+		(start 195.0297 87.2)
+		(end 195.0297 105.75)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -4424,8 +4436,8 @@
 		(uuid "713fcd94-194e-4ce6-88f8-9f1b8f780d5d")
 	)
 	(gr_line
-		(start 195.0297 72.5676)
-		(end 183.0297 72.5676)
+		(start 195.0297 105.75)
+		(end 182.5 105.75)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -4434,7 +4446,27 @@
 		(uuid "50000000-0000-4000-8000-000000000001")
 	)
 	(gr_line
-		(start 195.0297 78.8176)
+		(start 182.5 105.75)
+		(end 182.5 112.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "Edge.Cuts")
+		(uuid "50000000-0000-4000-8000-000000000002")
+	)
+	(gr_line
+		(start 182.5 112.25)
+		(end 195.0297 112.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "50000000-0000-4000-8000-000000000003")
+	)
+	(gr_line
+		(start 195.0297 112.25)
 		(end 195.0297 121.845299)
 		(stroke
 			(width 0.05)
