@@ -106,8 +106,8 @@ const uint16_t PROGMEM right_3_combo[] = {KC_G, KC_H, COMBO_END};
 const uint16_t PROGMEM right_4_combo[] = {KC_Z, KC_B, COMBO_END};
 
 // parentheses
-const uint16_t PROGMEM lprn_combo[] = {KC_EQL, KC_AMPR, COMBO_END};
-const uint16_t PROGMEM rprn_combo[] = {KC_SLSH, KC_MINS, COMBO_END};
+const uint16_t PROGMEM lprn_combo[] = {KC_PLUS, KC_AMPR, COMBO_END};
+const uint16_t PROGMEM rprn_combo[] = {KC_QUOT, KC_MINS, COMBO_END};
 
 // brackets
 const uint16_t PROGMEM lbrk_combo[] = {KC_AMPR, KC_PIPE, COMBO_END};
